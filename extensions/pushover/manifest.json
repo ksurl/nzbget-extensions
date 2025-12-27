@@ -1,0 +1,36 @@
+{
+  "main": "main.sh",
+  "name": "pushover",
+  "homepage": "https://pushover.net",
+  "kind": "POST-PROCESSING",
+  "displayName": "pushover",
+  "version": "1.0",
+  "nzbgetMinVersion": "24",
+  "author": "ksurl",
+  "license": "MIT",
+  "about": "Sends pushover notification.",
+  "queueEvents": "",
+  "taskTime": "",
+  "requirements": [
+    "This script requires curl to be installed on your system."
+  ],
+  "description": ["This script sends a pushover notification when the job is done."],
+  "options": [
+    {
+      "name": "apptoken",
+      "displayName": "Application Token",
+      "value": "",
+      "description": ["Pushover application token."],
+      "select": []
+    },
+    {
+      "name": "usertoken",
+      "displayName": "User Token",
+      "value": "",
+      "description": ["Pushover user token."],
+      "select": []
+    }
+  ],
+  "commands": [],
+  "sections": []
+}

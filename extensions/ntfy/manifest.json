@@ -1,0 +1,43 @@
+{
+  "main": "main.sh",
+  "name": "ntfy",
+  "homepage": "https://docs.ntfy.sh",
+  "kind": "POST-PROCESSING",
+  "displayName": "ntfy",
+  "version": "1.0",
+  "nzbgetMinVersion": "24",
+  "author": "ksurl",
+  "license": "MIT",
+  "about": "Sends ntfy notification when download is completed.",
+  "queueEvents": "",
+  "taskTime": "",
+  "requirements": [
+    "This script requires curl to be installed on your system."
+  ],
+  "description": ["This script sends a ntfy notification when the job is done."],
+  "options": [
+    {
+      "name": "server",
+      "displayName": "Server",
+      "value": "ntfy.sh",
+      "description": ["ntfy server host"],
+      "select": []
+    },
+    {
+      "name": "topic",
+      "displayName": "Topic",
+      "value": "nzbget",
+      "description": ["ntfy topic"],
+      "select": []
+    },
+    {
+      "name": "token",
+      "displayName": "Token",
+      "value": "",
+      "description": ["ntfy token"],
+      "select": []
+    }
+  ],
+  "commands": [],
+  "sections": []
+}
